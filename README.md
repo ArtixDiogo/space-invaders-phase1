@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Clone de Space Invaders (Primeira Fase)
 
 Este projeto é uma recriação da primeira fase do clássico jogo de arcade *Space Invaders*, desenvolvido como parte de um módulo de estudo de programação. O objetivo principal foi implementar as mecânicas fundamentais do jogo utilizando uma estrutura de código limpa e orientada a objetos em C# com a Plataforma Uno.
@@ -72,5 +71,3 @@ O código foi refatorado para seguir os princípios da Programação Orientada a
 
 **Autor:**
 [Diogo Santos Cruz]
-=======
-
